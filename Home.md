@@ -13,7 +13,7 @@ The developer can integrate SDK
 
 RMP for App(Rakutenリワード) wiki　ページへようこそ!
 
-こちらのWikiでは、
+こちらのWikiでは、RMP For Apps (リワードSDK)についてのガイドになります
 
 Select Language
 * 日本語
