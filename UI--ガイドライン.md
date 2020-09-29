@@ -1,6 +1,5 @@
-# UIガイドライン
-こちらのガイドはRMP for Apps(リワードSDK)のネイティブ版([Android](https://github.com/rakuten-ads/Rakuten-Reward-Native-Android), [iOS](https://github.com/rakuten-ads/Rakuten-Reward-Native-iOS))を組み込み
-
+# UIガイド
+こちらのガイドはRMP for Apps(リワードSDK)のネイティブ版([Android](https://github.com/rakuten-ads/Rakuten-Reward-Native-Android), [iOS](https://github.com/rakuten-ads/Rakuten-Reward-Native-iOS))を組み込みUIを開発される場合のガイドラインになります。　
 
 ## 本ガイドラインに関して
 Native版リワードSDKはユーザ情報、ログイン機能、ミッション情報、ポイント獲得などリワードミッションに関わる機能をすべてAPIにて提供しております。　　
