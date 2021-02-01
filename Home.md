@@ -9,7 +9,7 @@ RMP for Apps = Rakuten Marketing Platform for Applications
 is Mobile App Action-Incentive Service
 We provide Mobile SDK to provide services.
 
-This is introduction guide(English)
+This is introduction guide(English) [Rakuten Reward SDK Native Introduction Guide](https://github.com/rakuten-ads/rmpforapps/wiki/Rakuten-Reward-SDK-Native-Introduction-Guide)
 
 
 RMP for App(Rakutenリワード) wiki　ページへようこそ!
