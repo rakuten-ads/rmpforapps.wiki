@@ -12,43 +12,38 @@ Developers can customize UI using those APIs.
 This Guideline explains required User Interface to start RMP for Apps
 
 ## UI
-1. Rakuten Reward SDK Portal
-2. 楽天会員ログイン
-3. 楽天リワードTOP
-4. ミッションリスト
-5. ポイント未獲得ミッションリスト
-6. ポイント獲得／広告配信
-7. その他画面
-8. ミッション達成通知バナー
-9. その他注意点
+1. Can join Reward SDK Mission
+2. Rakuten Membership Login 
+3. Rakuten Reward Top (member info etc...)
+4. Active Mission List
+5. Unclaim Mission Point List
+6. Point Claim / Show Advertisement
+7. Others(Settings)
+8. Mission Achievement Banner
 
 ### Rakuten Reward SDK Portal
-1. アプリ内に楽天リワードへの導線を設置頂く必要があります
-2. 楽天リワード初回参加時にユーザから楽天リワードの利用規約同意を取得して頂く必要があります
-(リワード参加前に規約同意を得るフローをご用意ください。（ポップアップ、パブリッシャー様側の利用規約に追記など)
+1. Application is required to use Rakuten Reward function
+2. Need agreement to use Rakuten Reward
+Please prepare flow to get agreement from users
 
+### Rakuten Membership Login
+To join Rakuten Reward Mission, the user needs to login as Rakuten Member.
+SDK provides Login page for developers.
+Unfortunately, this part is not customizable. Please use built in function
 
-### 楽天会員ログイン
-リワードミッション初回参加時やユーザが一度ログアウトした場合、楽天会員ログインが必要です
-枠内のログイン画面は楽天共通画面となるためカスタマイズ不可となります
+### Rakuten Reward Top
+Rakuten Member information(point, member name), Reward SDK point info etc...
 
--- Image --
-
-### 楽天リワードTOP
-会員情報、ポイント情報やリワードに関するお知らせを確認するページです
-
-
-
-### ミッションリスト
+### Active Mission List 
 ユーザがアプリ内で開催されているミッション内容やミッションの達成状況を確認できるページです
 リワード管理画面上で設定したミッション内容の情報が表示されます
 
 
 
-### ポイント未獲得ミッションリスト
-ミッション達成済／ポイント未獲得のミッションが表示されるページです
-「獲得」ボタンを押すと広告が配信されポイントがユーザに付与されます
-ユーザは達成済ミッションごとにポイント獲得のアクションを実行する必要があります
+### Unclaim Mission Point List
+The page to show Achieved Mission(Unclaim Point)
+If users press achievement button, they can get points with claim UI
+This UI required to show each achievement items (Use API responses)
 
 ### Point Claim / Advertisement
 Advertisement part is not customisable 
