@@ -35,9 +35,8 @@ Unfortunately, this part is not customizable. Please use built in function
 Rakuten Member information(point, member name), Reward SDK point info etc...
 
 ### Active Mission List 
-ユーザがアプリ内で開催されているミッション内容やミッションの達成状況を確認できるページです
-リワード管理画面上で設定したミッション内容の情報が表示されます
-
+Users can check active mission list
+This mission list is from Reward Developer portal
 
 
 ### Unclaim Mission Point List
