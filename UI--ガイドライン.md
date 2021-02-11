@@ -62,9 +62,14 @@ NativeでデフォルトUIを提供させていただき、かつ開発者側で
 ### その他画面
 各月のリワードミッションによる獲得ポイント数を表示 
 
-楽天リワード利用規約（https://reward.rakuten.co.jp/tos/）
-プライバシーポリシー
+* 楽天リワード利用規約（https://reward.rakuten.co.jp/tos/） 
+* プライバシーポリシー (https://reward.rakuten.co.jp/privacy)
+* ヘルプページ(https://biz.reward.faq.rakuten.net/s/)
 
+※台湾版の場合
+* 楽天リワード利用規約（https://reward.rakuten.co.jp/tw/userterms.html） 
+* プライバシーポリシー (https://reward.rakuten.co.jp/tw/privacypolicy.html)
+* ヘルプページ(https://reward.faq.rakuten.net/tw/s/)
 
 ### ミッション達成通知バナー
 楽天ログイン済ユーザがミッション達成に必要なアクションを完了した際に達成通知バナーを出すことが可能です
