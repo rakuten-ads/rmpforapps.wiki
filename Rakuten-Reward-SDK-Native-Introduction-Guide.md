@@ -21,3 +21,9 @@ When you terminates services, please follow this guide.
 * [Flow to stop Reward SDK service](https://rak.app.box.com/file/338916111410?s=4u3m32csde8tburl1gd8rjphx6astggd)  
 
 Question about it : Sales or Information desk
+
+# Improvement Advertisement 
+Some of our SDK advertisement uses SSP, to improve advertisement performance, SDK requests some additional implementation(not mandatory)
+
+
+
