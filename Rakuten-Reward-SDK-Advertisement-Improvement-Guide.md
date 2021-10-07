@@ -4,14 +4,14 @@ Reward SDK has region setting. If your app use TW region. Please read this docum
 
 ## Background
 Reward SDK Native uses Programatic Ads. 
-Programatic Ads requires some preparation to enhance advertisement optimization using advertisement common technology.
+Programatic Ads requires some preparation to enhance advertisement optimization using advertisement common technology.<br>
 We recommend to support app-ads.txt to prepare for publishers.
 
 ## What is required actions
 1. Prepare app-ads.txt, and ads.txt for SSP (SDK team prepare this file)
-If your service already had this, please merge it
+<br>If your service already had this, please merge it
 2. Put this file under your web page domain (app web page domain)
-Example)  https://www.rakuten.co.jp   →   https://www.rakuten.co.jp/app-ads.txt    https://www.rakuten.co.jp/ads.txt  
+<br>Example)  https://www.rakuten.co.jp   →   https://www.rakuten.co.jp/app-ads.txt    https://www.rakuten.co.jp/ads.txt  
 Please check your developer's website.
 
 3. Please inform following information to SDK team 
@@ -26,7 +26,7 @@ Please check your developer's website.
 
 
 ### app-ads.txt, ads.txt
-This is for SSP and DPS, DPS read this data and understand app details.
+This is for SSP and DPS, DPS read this data and understand app details.<br>
 It's better to use this to improve advertisement performance. For more details, please check iAB or Google web page.
 
 **Expected file (Please use following)**
@@ -43,7 +43,7 @@ This function supports from ver 2.1.0 both iOS and Android.
 |    |  What info?  | Example |
 | ---- | ---- | ---- |
 | appDomain | Application Domain(Page top etc...)  | https://reward.rakuten.co.jp |
-| storeUrl | Google Play, iTunes Store(App Store) URL | Android : https://play.google.com/store/apps/details?id=jp.co.rakuten.android<br> iOS : https://apps.apple.com/jp/app/%E6%A5%BD%E5%A4%A9%E5%B8%82%E5%A0%B4/id419267350?l=en |
+| storeUrl | Google Play, iTunes Store(App Store) URL | Android : https://play.google.com/store/apps/details?id=jp.co.rakuten.android <br> iOS : https://apps.apple.com/jp/app/%E6%A5%BD%E5%A4%A9%E5%B8%82%E5%A0%B4/id419267350?l=en |
 
 
 ### Block Specific domain Ads
